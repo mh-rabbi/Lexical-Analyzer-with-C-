@@ -1,0 +1,11 @@
+void main ()
+
+{
+    int num,number,x,y,sum = 0;
+    cin >> num >> number;
+    sum  += num + number + 1.7 + 10 + 77.7E-3 ;
+    cout << sum << endl;
+    x=num ^ number;
+    y=num | number;
+    return 0;
+}
